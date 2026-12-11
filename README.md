@@ -1,6 +1,8 @@
-# VetBridge AI
+# VetTrail
 
-VetBridge AI is an independent resource navigator for U.S. veterans. It links to six official VA.gov resources:
+Find your starting point for VA benefits and services
+
+VetTrail is an independent resource navigator for U.S. veterans. It links to six official VA.gov resources:
 
 - [Disability compensation](https://www.va.gov/disability/)
 - [Education benefits](https://www.va.gov/education/)
