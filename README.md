@@ -1,10 +1,17 @@
 # VetBridge AI
 
-VetBridge AI is an independent resource navigator for U.S. veterans. It links to official VA.gov pages for disability compensation and education benefits.
+VetBridge AI is an independent resource navigator for U.S. veterans. It links to six official VA.gov resources:
+
+- [Disability compensation](https://www.va.gov/disability/)
+- [Education benefits](https://www.va.gov/education/)
+- [Housing assistance](https://www.va.gov/housing-assistance/)
+- [Careers and employment](https://www.va.gov/careers-employment/)
+- [VA health care](https://www.va.gov/health-care/)
+- [VA forms](https://www.va.gov/forms/)
 
 ## Run locally
 
-Open Terminal in the project folder and run these commands:
+The app runs without an API key. Open Terminal in the project folder and run these commands:
 
 ```sh
 python3 -m venv .venv
